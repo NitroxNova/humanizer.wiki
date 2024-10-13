@@ -7,3 +7,4 @@
 ## How to Use  
 - [Getting Started](Getting-Started)
 - [Adding Equipment](Equipment)
+- [Attaching Equipment to Human](Working-with-Equipment)
