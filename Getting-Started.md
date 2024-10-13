@@ -1,5 +1,5 @@
 This getting started will assume that you have learned basics about setting up a project in Godot and have familiarity with Godot folder structures and how to interact with Godot.
-# Installing Pack.
+# Installing Package
 ## Step 1: Get Package
 Download the latest version of Humanizer from the Releases section. This can be found below:
 [Releases](https://github.com/NitroxNova/humanizer/releases)
