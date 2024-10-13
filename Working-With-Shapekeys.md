@@ -2,9 +2,13 @@ Shape keys are a method of warping the mesh to make unique characters. These sha
 
  
 ## Getting All usable shapekeys
+
 When working with shapekeys it is often useful to know all of the shape key options that are loaded in the current version of Humanizer. The following line of code will return a categorized dictionary of all possible shape keys.
+
 `var dict_of_shapekeys = HumanizerTargetService.get_shapekey_categories()`
+
 Categories include:
+
 |Category| Description|
 |--------|------------|
 |Macro| A set of shape keys that define other shape keys to achieve a full character effect|
@@ -27,8 +31,11 @@ Categories include:
 
 ## Changing a shape key with in class HumanizerEditorTool
 This section assumed you have a reference to a node with type HumanizerEditorTool in a script named het.
+
 To set the shape key value use the following line of code:
+
 `het.set_shapekeys({"SHAPEKEY_NAME":NUMBER_0_to_1})`
+
 Where SHAPEKEY_NAME is a name of a shape key found in previous section. and NUMBER_0_to_1 is a float between 0 and 1
 
 
