@@ -1,2 +1,2 @@
 Return Home 
-[Home] (wiki)
+[Home]([wiki](https://github.com/NitroxNova/humanizer/wiki))
