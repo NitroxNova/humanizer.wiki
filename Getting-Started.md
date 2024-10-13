@@ -14,9 +14,11 @@ Open Humanizer Global node by selecting "Project> Project Settings"
 Select the Global Tab double click "HumanizerGlobal" in the Node Tree
 
 ![Humanizer global node](https://github.com/user-attachments/assets/1d1eaf42-6525-44e6-8000-eb86924f8983)
+
 Open "Paths>Config" in the inspector, and press "Add Element"
 
 ![Add Elements](https://github.com/user-attachments/assets/bb086666-97a0-4aeb-bcd2-9dbbfeadfe5a)
+
 ## Step 6: Reload Project
 Reload the project. Using "Project>Reload Current Project"
 
