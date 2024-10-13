@@ -5,4 +5,5 @@
 - https://github.com/makehumancommunity  
   
 ## How to Use  
+- [Getting Started](Getting-Started)
 - [Adding Equipment](Equipment)
