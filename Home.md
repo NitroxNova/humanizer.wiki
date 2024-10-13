@@ -8,3 +8,4 @@
 - [Getting Started](Getting-Started)
 - [Adding Equipment](Equipment)
 - [Attaching Equipment to Human](Working-with-Equipment)
+- [Using Shapekeys](Working-With-Shapekeys)
