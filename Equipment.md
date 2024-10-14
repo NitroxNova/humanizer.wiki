@@ -7,7 +7,7 @@ For more info on creating clothes (has now been integrated into mpfb2, but mostl
 once you have the .mhclo, .obj and any relevant texture images, place these files in the assets/clothes or assets/body_parts folder
 ## Adding Slots to the .mhclo
 Humanizer uses slots to determine what equipment can be worn at the same time. if you equip a pair of pants, it will remove the existing pants or skirt. The same applies to body parts (hair, eyes..) You can open the mhclo with a text editor and add the tags like so:  
-  
+  ![](https://github.com/NitroxNova/wiki_images/blob/main/Humanizer/Clothing_Tags.png)  
 These are the default body part tags, but you can add more in the global config settings:  
   
 |Tag| Location|
@@ -23,7 +23,7 @@ These are the default body part tags, but you can add more in the global config 
 |Tongue| Place the mesh inside the mouth|
 |Teeth| Places the mesh inside the Mouth|
 
-and the tags for the clothes: Important, the "Clothes" is appended automatically, so do "tag Torso" not "tag TorsoClothes"  
+and the tags for the clothes, these correspond to the assets/clothes folder  
 
 |Tag| Location|
 |----|--------|
