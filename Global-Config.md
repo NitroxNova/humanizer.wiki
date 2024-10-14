@@ -1,2 +1,2 @@
 ## Clothing and Body Parts Slots  
-![](https://github.com/NitroxNova/wiki_images/blob/main/Humanizer/Global_Config_Slots.png)
+![Global_Config_Slots](https://github.com/user-attachments/assets/42842d53-53a4-46e3-b582-9dce608b5495)
