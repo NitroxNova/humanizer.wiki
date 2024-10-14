@@ -8,7 +8,7 @@ once you have the .mhclo, .obj and any relevant texture images, place these file
 ## Adding Slots to the .mhclo
 Humanizer uses slots to determine what equipment can be worn at the same time. if you equip a pair of pants, it will remove the existing pants or skirt. The same applies to body parts (hair, eyes..) You can open the mhclo with a text editor and add the tags like so:  
   ![](https://github.com/NitroxNova/wiki_images/blob/main/Humanizer/Clothing_Tags.png)  
-These are the default body part tags, but you can add more in the global config settings:  
+These are the default body part tags, but you can add more in the [global config settings](Global-Config):  
   
 |Tag| Location|
 |----|--------|
