@@ -38,7 +38,7 @@ and the tags for the clothes, these correspond to the assets/clothes folder
 
 If you need more slots, simply add them to the HumanizerGlobal scene  
 
-## Adding Tag To file
+## Adding Bones To file
 
 For humanizer to know where to attach the .mhclo file a tag is required. The tag can be added to a .mhclo by editing the the .mhclo with any text editor. valid tags are related to the Bones on the model, you will have to look at the retargeted skeleton and use the bone name you want to attach to.
 
