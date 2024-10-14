@@ -5,8 +5,11 @@ For more info on creating clothes (has now been integrated into mpfb2, but mostl
 - https://static.makehumancommunity.org/assets/creatingassets/makeclothes/introduction.html
   
 once you have the .mhclo, .obj and any relevant texture images, place these files in the assets/clothes or assets/body_parts folder
-## Choosing a Bone for attachment point for the .mhclo
-For humanizer to know where to attach the .mhclo file a tag is required. The tag can be added to a .mhclo by editing the the .mhclo with any text editor. valid tags are related to the Bones on the model, these include:
+## Adding Slots to the .mhclo
+Humanizer uses slots to determine what equipment can be worn at the same time. if you equip a pair of pants, it will remove the existing pants or skirt. The same applies to body parts (hair, eyes..) You can open the mhclo with a text editor and add the tags like so:  
+  
+These are the default body part tags, but you can add more in the global config settings:  
+  
 |Tag| Location|
 |----|--------|
 |Body | This is the entire body base mesh|
@@ -18,17 +21,27 @@ For humanizer to know where to attach the .mhclo file a tag is required. The tag
 |LeftEyelash| Places the mesh on the Left Eyelid|
 |Hair| Place the top of the head|
 |Tongue| Place the mesh inside the mouth|
-|Tongue| Places the mesh inside the Mouth|
 |Teeth| Places the mesh inside the Mouth|
-|Hips| Places the mesh around the hips|
-|Chest| Places mesh around the body|
-|LeftHand| Places mesh around the Left Hand|
-|RightHand| Places mesh around the Right Hand|
-|Head| Places mesh around the body|
 
-Other bones can be used, these are commonly used bones.
+and the tags for the clothes: Important, the "Clothes" is appended automatically, so do "tag Torso" not "tag TorsoClothes"  
+
+|Tag| Location|
+|----|--------|
+|Head| Places mesh around the body|
+|Eyes| Places the mesh around the hips|
+|Mouth| Places mesh around the body|
+|Hands| Places mesh around the Left Hand|
+|Arms| Places mesh around the Right Hand|
+|Torso| Places mesh around the Right Hand|
+|Legs| Places mesh around the Right Hand|
+|Feet| Places mesh around the Right Hand|
+
+If you need more slots, simply add them to the HumanizerGlobal scene  
 
 ## Adding Tag To file
+
+For humanizer to know where to attach the .mhclo file a tag is required. The tag can be added to a .mhclo by editing the the .mhclo with any text editor. valid tags are related to the Bones on the model, you will have to look at the retargeted skeleton and use the bone name you want to attach to.
+
 After the basic info, add a line with "tag BONENAME" replacing "BONENAME" with the selected bone form above.
 NOTE: Adding more tags will cause the object to take up both slots.
 
