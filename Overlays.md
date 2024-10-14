@@ -1,6 +1,8 @@
 # Overlay Config
 A Humanizer Material Config contains an array of overlays. These work like layers in photoshop, where each image is stacked on the previous.  
-![](https://github.com/NitroxNova/wiki_images/blob/main/Humanizer/humanizer_material_config.png)  
+  
+![humanizer_material_config](https://github.com/user-attachments/assets/b2dac0de-ebd7-476a-a45d-4f4d0be7271e)
+
 Each overlay can have an albedo texture path, albedo color, normal texture path, ambient occulsion texture path, and an offset. more will be added in the future.  
 ## Color
 Overlays are used on the eyeballs to change the iris color.  
