@@ -38,10 +38,10 @@ and the tags for the clothes, these correspond to the assets/clothes folder
 
 If you need more slots, simply add them to the HumanizerGlobal scene  
 
-## Adding Bones To file
+## Adding Bones To file  
 
-For humanizer to know where to attach the .mhclo file a tag is required. The tag can be added to a .mhclo by editing the the .mhclo with any text editor. valid tags are related to the Bones on the model, you will have to look at the retargeted skeleton and use the bone name you want to attach to.
+![rigged_pony_down](https://github.com/user-attachments/assets/1dc9d3ec-2ccd-4ac1-beb8-75e4fb627704)
+![pony_tail_fly](https://github.com/user-attachments/assets/0ffa10f0-394c-46a0-a853-13c36e84c3a6)
 
-After the basic info, add a line with "tag BONENAME" replacing "BONENAME" with the selected bone form above.
-NOTE: Adding more tags will cause the object to take up both slots.
+If youd like to attach bones to the equipment, you'll need to follow the steps for [Rigging Equipment](Rigging-Equipment)
 
