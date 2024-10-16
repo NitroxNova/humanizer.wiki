@@ -5,7 +5,7 @@
 
 ## Import to Blender  
 
-Import the .obj for the equipment into Blender. Then go to the 'Scripting' tab and open (or paste) the python script at humanizer/scripts/blender_vertex_ids.py  
+Once youve created the equipment with makeclothes or mpfb2, Import the generated .obj into Blender. Then go to the 'Scripting' tab and open (or paste) the python script at humanizer/scripts/blender_vertex_ids.py  
 
 ![Screenshot from 2024-10-16 13-59-51](https://github.com/user-attachments/assets/8b2f0e7c-221d-40c5-9a97-f021d0710af2)
 
