@@ -15,7 +15,7 @@ Running the script will inject the .obj's vertex id into the uv data-field. This
 ## Add bones in Blender
 
 Then you can add the bones and use 'weight painter' mode to assign them to each vertex. 
-make sure you bone names are unique to the equipment, so they dont conflict with other rigged bone names. Any vertex with less than 1 total weight will automatically be assigned to the neutral_bone (so dont add any bones with this name), and the new weights will be combined with the existing ones. This allows the hair on top to be weighted to the head, and just the ponytail part is affected by the added bones.
+make sure your bone names are unique to the equipment, so they dont conflict with other rigged bone names. Any vertex with less than 100% total weight will automatically be assigned to the neutral_bone (so dont add any bones with this name), and the new weights will be combined with the existing ones. This allows the hair on top to be weighted to the head, and just the ponytail part is affected by the added bones.
 
 ![ponytail_weights](https://github.com/user-attachments/assets/c55eed5a-0f74-4911-b77d-6d97f9d01fb6)
 ![Screenshot from 2024-10-16 14-25-15](https://github.com/user-attachments/assets/490e347e-7602-43e3-b5a1-71a2ee10a314)  
