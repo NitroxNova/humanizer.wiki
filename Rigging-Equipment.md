@@ -1,7 +1,20 @@
 # How to add Bones to Equipment
 
 ![rigged_pony_down](https://github.com/user-attachments/assets/5c590bc3-e156-49e9-9252-aac8d9d03462)
-![pony_tail_fly](https://github.com/user-attachments/assets/53c36030-fd17-4337-8abd-9dfc22145833)
+![pony_tail_fly](https://github.com/user-attachments/assets/53c36030-fd17-4337-8abd-9dfc22145833)  
+
+## Import to Blender  
+
+Import the .obj for the equipment into Blender. Then go to the 'Scripting' tab and open (or paste) the python script at humanizer/scripts/blender_vertex_ids.py  
+
+![Screenshot from 2024-10-16 13-59-51](https://github.com/user-attachments/assets/8b2f0e7c-221d-40c5-9a97-f021d0710af2)
+
+
+Running the script will inject the .obj's vertex id into the uv data-field. This is **necessary** because you cant export bones in an .obj, so we have to use .glb but then all the vertices get duplicated and reordered. This allows us to reference the original make_human vertex ids from the new glb.
+
+## Add bones in Blender
+
+Then you can add the bones and use weight painter to 
   
 ## Add root bone name to MHCLO file
 
