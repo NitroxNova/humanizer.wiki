@@ -14,7 +14,12 @@ Running the script will inject the .obj's vertex id into the uv data-field. This
 
 ## Add bones in Blender
 
-Then you can add the bones and use weight painter to 
+Then you can add the bones and use 'weight painter' mode to assign them to each vertex. 
+make sure you bone names are unique to the equipment, so they dont conflict with other rigged bone names.
+
+![ponytail_weights](https://github.com/user-attachments/assets/c55eed5a-0f74-4911-b77d-6d97f9d01fb6)
+![Screenshot from 2024-10-16 14-25-15](https://github.com/user-attachments/assets/490e347e-7602-43e3-b5a1-71a2ee10a314)
+
   
 ## Add root bone name to MHCLO file
 
