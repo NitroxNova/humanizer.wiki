@@ -7,5 +7,6 @@
 ## How to Use  
 - [Getting Started](Getting-Started)
 - [Adding Equipment](Equipment)
+- [Rigging Equipment](Rigging-Equipment)
 - [Attaching Equipment to Human](Working-with-Equipment)
 - [Using Shapekeys](Working-With-Shapekeys)
