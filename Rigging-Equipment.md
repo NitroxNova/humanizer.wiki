@@ -15,14 +15,18 @@ Running the script will inject the .obj's vertex id into the uv data-field. This
 ## Add bones in Blender
 
 Then you can add the bones and use 'weight painter' mode to assign them to each vertex. 
-make sure you bone names are unique to the equipment, so they dont conflict with other rigged bone names.
+make sure you bone names are unique to the equipment, so they dont conflict with other rigged bone names. Any vertex with less than 1 total weight will automatically be assigned to the neutral_bone (so dont add any bones with this name), and the new weights will be combined with the existing ones. This allows the hair on top to be weighted to the head, and just the ponytail part is affected by the added bones.
 
 ![ponytail_weights](https://github.com/user-attachments/assets/c55eed5a-0f74-4911-b77d-6d97f9d01fb6)
-![Screenshot from 2024-10-16 14-25-15](https://github.com/user-attachments/assets/490e347e-7602-43e3-b5a1-71a2ee10a314)
+![Screenshot from 2024-10-16 14-25-15](https://github.com/user-attachments/assets/490e347e-7602-43e3-b5a1-71a2ee10a314)  
+
+Now you'll want to export the project in the .glb format. Make sure you name it the same as the equipment obj, with '_rigged' appended. you will need both the obj and the glb for it to work. 
 
   
 ## Add root bone name to MHCLO file
 
 ![bone_name_mhclo](https://github.com/user-attachments/assets/26123c12-12ad-4924-877d-0e9b02f67724)  
 
-You will need to look at the skeleton to determine which bone on the base skeleton to attach the equipment to. Each equipment will only be attached to one bone (so if you have wings they will need to be left and right body parts). By default, most the retargeted skeletons will have the same bone names. if you want it to work for the original (unretargeted) skeletons, you can add additional 'bone_name' tags as shown in the ponytail.mhclo   
+You will need to look at the skeleton to determine which bone on the base skeleton to attach the equipment to. Each equipment will only be attached to one bone (so if you have wings they will need to be left and right body parts). By default, most the retargeted skeletons will have the same bone names. if you want it to work for the original (unretargeted) skeletons, you can add additional 'bone_name' tags as shown in the ponytail.mhclo  
+  
+Make sure you save the file (and close the authoring scene) and now you can 'import all assets' to generate the new equipment resource.
