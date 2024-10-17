@@ -11,3 +11,10 @@ Overlays are used on the eyeballs to change the iris color.
 
 you can click on the colored box to select a new color. Then hit 'Update Material' if you're in the editor and the eye color changes. See that it only affects the left eye.  
  
+## Offset
+You can change the starting position of the overlay using 'offset'. This is used for the black_eye and wings_tattoo in the humanizer/data/assets/overlay_examples, notice that the png is smaller than the skin texture. This does not work like projection, if you move it around you will see the texture gets distorted. 
+
+![Screenshot from 2024-10-17 12-41-29](https://github.com/user-attachments/assets/cc23f8e6-6d56-43a1-ae10-35490e65bdc2)
+![Screenshot from 2024-10-17 12-41-47](https://github.com/user-attachments/assets/47ccbca0-0c3c-4713-9424-9f3b03d3b6dc)
+
+
