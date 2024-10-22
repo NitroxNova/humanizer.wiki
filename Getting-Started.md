@@ -9,7 +9,7 @@ Extract the humanizer package into the "addons" folder in the project.
 Rename the folder "humanizer-X.X.X" to "humanizer"
 ## Step 4: Reload Project
 Reload the project. Using "Project>Reload Current Project"  
-Under "Project > Project Settings.." make sure both the Humanizer plugin and the HumanizerGlobal are enabled.  
+Under "Project > Project Settings.." make sure both the Humanizer plugin and the HumanizerGlobal are enabled. You may need to reload again if its throwing errors.    
 
 ![Screenshot from 2024-10-21 23-01-50](https://github.com/user-attachments/assets/0239df49-403e-4b23-a71e-0bc15ecc5405)
 ![Screenshot from 2024-10-21 23-01-40](https://github.com/user-attachments/assets/67239d32-2b27-45bf-aa3d-65602e944055)
