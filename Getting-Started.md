@@ -20,7 +20,7 @@ Open the config resource at res://humanizer_global_config.res
 
 Open "Paths Config" in the inspector, and press "Add Element" and add the string path of your assets folder. This is where all the equipment files will go. You want this folder outside the plugin so you can update without losing your assets.
 
-![Add Elements](https://github.com/user-attachments/assets/bb086666-97a0-4aeb-bcd2-9dbbfeadfe5a)
+![Add Elements](https://github.com/user-attachments/assets/815f8976-3a4a-42c7-affc-db5a28c6189f)
 
 ## Step 6: Reload Project
 Reload the project. Using "Project>Reload Current Project"
