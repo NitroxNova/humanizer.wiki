@@ -15,12 +15,10 @@ Under "Project > Project Settings.." make sure both the Humanizer plugin and the
 ![Screenshot from 2024-10-21 23-01-40](https://github.com/user-attachments/assets/67239d32-2b27-45bf-aa3d-65602e944055)
 
 ## Step 5: Add Assets folder
-Open Humanizer Global node by selecting "Project> Project Settings"
-Select the Global Tab double click "HumanizerGlobal" in the Node Tree
+Open the config resource at res://humanizer_global_config.res  
+![Screenshot from 2024-10-21 22-57-42](https://github.com/user-attachments/assets/61c55517-fc96-482d-aa48-99c46d1a6ddf)
 
-![Humanizer global node](https://github.com/user-attachments/assets/1d1eaf42-6525-44e6-8000-eb86924f8983)
-
-Open "Paths>Config" in the inspector, and press "Add Element"
+Open "Paths Config" in the inspector, and press "Add Element"
 
 ![Add Elements](https://github.com/user-attachments/assets/bb086666-97a0-4aeb-bcd2-9dbbfeadfe5a)
 
