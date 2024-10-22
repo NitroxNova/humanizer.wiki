@@ -28,13 +28,13 @@ and the tags for the clothes, these correspond to the assets/clothes folder
 |Tag| Location|
 |----|--------|
 |Head| Places mesh around the body|
-|Eyes| Places the mesh around the hips|
-|Mouth| Places mesh around the body|
-|Hands| Places mesh around the Left Hand|
-|Arms| Places mesh around the Right Hand|
-|Torso| Places mesh around the Right Hand|
-|Legs| Places mesh around the Right Hand|
-|Feet| Places mesh around the Right Hand|
+|Eyes| Glasses, blindfold|
+|Mouth| Mask|
+|Hands| Gloves|
+|Arms| Long Sleeves|
+|Torso| shirts, dresses|
+|Legs| pants, skirts|
+|Feet| shoes, socks|
 
 If you need more slots, simply add them to the HumanizerGlobal scene  
 
