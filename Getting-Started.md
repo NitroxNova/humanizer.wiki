@@ -18,7 +18,7 @@ Under "Project > Project Settings.." make sure both the Humanizer plugin and the
 Open the config resource at res://humanizer_global_config.res  
 ![Screenshot from 2024-10-21 22-57-42](https://github.com/user-attachments/assets/61c55517-fc96-482d-aa48-99c46d1a6ddf)
 
-Open "Paths Config" in the inspector, and press "Add Element"
+Open "Paths Config" in the inspector, and press "Add Element" and add the string path of your assets folder. This is where all the equipment files will go. You want this folder outside the plugin so you can update without losing your assets.
 
 ![Add Elements](https://github.com/user-attachments/assets/bb086666-97a0-4aeb-bcd2-9dbbfeadfe5a)
 
