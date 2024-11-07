@@ -1,3 +1,3 @@
-By default, MakeHuman assets will typically have a mhmat file with associated images, in the downloaded folder. Humanizer will read the mhmat file and generate a material resource from it. You can add additional mhmats in the same folder for different materials.  
+By default, MakeHuman assets will typically have a [MHMAT](http://www.makehumancommunity.org/wiki/Documentation:File_formats_and_extensions#.mhmat_files) file with associated images, in the downloaded folder. Humanizer will read the mhmat file and generate a material resource from it. You can add additional mhmats in the same folder for different materials.  
 
 If you want to create materials in Godot, create a 'materials' folder in your assets path, create a subdirectory with the asset resource name. You can now create a StandardMaterial3D in this folder, be sure to set the resource name, and then reload the registry to see your new materials in the authoring dropdowns. 
