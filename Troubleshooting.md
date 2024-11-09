@@ -1,1 +1,1 @@
-If the editor keeps crashing after you open it, especially after a new update, try deleting the .godot folder
+If the editor keeps crashing after you open it, especially after a new update, try deleting the .godot folder and then reopen the project in godot
