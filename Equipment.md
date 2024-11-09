@@ -4,7 +4,7 @@ Clothing and body parts can be imported from makehuman assets, makeclothes or mp
 For more info on creating clothes (has now been integrated into mpfb2, but mostly still applies)  
 - https://static.makehumancommunity.org/assets/creatingassets/makeclothes/introduction.html
   
-once you have the .mhclo, .obj and any relevant texture images, place these files in the assets/clothes or assets/body_parts folder
+once you have the MHCLO, MHMAT, OBJ and any relevant texture images, place these files in the assets/clothes or assets/body_parts folder
 ## Adding Slots to the .mhclo
 Humanizer uses slots to determine what equipment can be worn at the same time. One piece of equipment can take up multiple slots. if you equip a pair of pants, it will remove the existing pants or skirt. The same applies to body parts (hair, eyes..). You will need to open the .mhclo with a text editor and add the tags like so:  
 ![Clothing_Tags](https://github.com/user-attachments/assets/e68ed6db-5194-4988-b4b7-7c7a88366abb)  
