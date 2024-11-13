@@ -5,7 +5,7 @@ You can find the Global Config under the 'Project Settings' -> 'Globals' tab. do
 
 ![Screenshot from 2024-11-12 23-16-29](https://github.com/user-attachments/assets/9c65c20c-25ed-41cf-b7d1-889218b33960)  
 
-from here you can see and modify the global config settings. 
+from here you can see and modify the global config settings by clicking on the HumanizerConfig node. 
 
 ![Screenshot from 2024-11-12 23-23-16](https://github.com/user-attachments/assets/8f0e112e-1be2-4f93-8ead-551805248b05)
 
