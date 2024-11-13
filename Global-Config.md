@@ -9,6 +9,7 @@ from here you can see and modify the global config settings by clicking on the H
 
 ![Screenshot from 2024-11-12 23-23-16](https://github.com/user-attachments/assets/8f0e112e-1be2-4f93-8ead-551805248b05)
 
+## Config Override
 If you want to override the global config settings so your project can work without modifying the plugin, you'll need to make a config resource and save it at **res://humanizer_global_config.res**  You'll need to reload the project so it registers the new file, but then you can edit this file and save it to update the humanizer global settings.  
 ![Screenshot from 2024-11-12 23-27-28](https://github.com/user-attachments/assets/97dacc80-b016-4856-953c-41e5e7d855e1)
 ![Screenshot from 2024-11-12 23-28-50](https://github.com/user-attachments/assets/97748110-ac72-41db-adbc-fcabab1c98ca)
