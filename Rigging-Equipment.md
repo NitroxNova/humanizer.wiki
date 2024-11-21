@@ -25,8 +25,7 @@ Now you'll want to export the project in the .glb format. Make sure you name it 
   
 ## Add root bone name to MHCLO file
 
-![bone_name_mhclo](https://github.com/user-attachments/assets/26123c12-12ad-4924-877d-0e9b02f67724)  
+Now using asset importer to define bones WIP
 
-You will need to look at the skeleton to determine which bone on the base skeleton to attach the equipment to. Each equipment will only be attached to one bone (so if you have wings they will need to be left and right body parts). By default, most the retargeted skeletons will have the same bone names. if you want it to work for the original (unretargeted) skeletons, you can add additional 'bone_name' tags as shown in the ponytail.mhclo  
+You will need to look at the skeleton to determine which bone on the base skeleton to attach the equipment to. Each equipment will only be attached to one bone (so if you have wings they will need to be left and right body parts). By default, most the retargeted skeletons will have the same bone names.
   
-Make sure you save the file (and close the authoring scene) and now you can 'import all assets' to generate the new equipment resource.
