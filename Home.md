@@ -3,6 +3,11 @@
 - http://www.makehumancommunity.org/
 - https://static.makehumancommunity.org/mpfb.html
 - https://github.com/makehumancommunity  
+
+## Important!
+[Use the latest 2.1.1 release](https://github.com/NitroxNova/humanizer/releases/tag/v2.1.1)  
+new version with separate import and authoring plugins, coming soon!  
+[humanizer import plugin](https://github.com/NitroxNova/humanizer_import)
   
 ## How to Use  
 - [Getting Started](Getting-Started)
