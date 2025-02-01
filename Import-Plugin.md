@@ -1,3 +1,3 @@
-you will need to have the humanizer main plugin and the humanizer_import plugin in your addons folder. You Do Not Need the humanizer_assets, as they wont be loaded anyway.  
+You should have your import environment separate from you game dev environment. Assets are packaged in zip files, so you can just drop them into your main project. But if you need to regenerate anything, its good to keep the original files. you will need to have the humanizer main plugin and the humanizer_import plugin in your addons folder. You Do Not Need the humanizer_assets, as they wont be loaded anyway.  
 
 From the Project>Tools>Humanizer Import menu, you can find all of the asset import functions. 
