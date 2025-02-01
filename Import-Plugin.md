@@ -1,3 +1,5 @@
 You should have your import environment separate from you game dev environment. Assets are packaged in zip files, so you can just drop them into your main project. But if you need to regenerate anything, its good to keep the original files. you will need to have the humanizer main plugin and the humanizer_import plugin in your addons folder. You Do Not Need the humanizer_assets, as they wont be loaded anyway.  
 
+This plugin handles all the mhclo, mhmat, target jsons, and fbx animations from mixamo, turns them into Resource files that humanizer can use. If you want an example of how i have the system assets set up, you can look at the [humanizer import environment](https://github.com/NitroxNova/hz_import_environment) . It is not necessary for you to use this project to create your own assets, its just so i have an archive in case the system assets need to be updated.  
+
 From the Project>Tools>Humanizer Import menu, you can find all of the asset import functions. 
