@@ -1,5 +1,7 @@
 You should have your import environment separate from you game dev environment. Assets are packaged in zip files, so you can just drop them into your main project once generated. But if you need to change or update anything, its good to keep the original files. you will need to have the [humanizer](https://github.com/NitroxNova/humanizer) main plugin and the [humanizer_import](https://github.com/NitroxNova/humanizer_import) plugin in the addons folder. You Do Not Need the humanizer_assets, as they wont be loaded anyway.  
-
+  
+![Screenshot from 2025-02-01 19-33-02](https://github.com/user-attachments/assets/65509474-27bb-49a0-93c3-f68e45063574)
+  
 just ignore any warnings and errors, make sure the humanizer and humanizer_import plugins are enabled (can manually toggle) and the humanizer global is also loaded  
 ![Screenshot from 2025-02-01 19-04-49](https://github.com/user-attachments/assets/bd6f173d-b98b-4194-a0a2-5d0c2c527d98)
 ![Screenshot from 2025-02-01 19-04-54](https://github.com/user-attachments/assets/c9ffede1-4c2b-41e2-bed5-76c4bbbff502)
