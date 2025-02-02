@@ -7,5 +7,5 @@ Hit 'Next' and select whatever animation you want
 Use the Download button, make sure 'FBX binary(.fbx)' and 'with skin' are enabled. The other options are up to you, then push 'Download'  
 ![Screenshot from 2025-02-01 20-20-04](https://github.com/user-attachments/assets/a4ecf5c6-1e93-44a5-a96a-21817f4be6f6)  
   
-Move the downloaded fbx files into your res://data/input/animation folder. You can add -loop to the filename to make the animation loop    
+Now you'll want to make a new folder in the res://data/input/animation. I've called it 'rpg' for this example, The foldername will determine what library name the animations are saved to. The filenames will become the animation name. You can add -loop to the filename to make the animation loop    
 ![Screenshot from 2025-02-01 21-11-05](https://github.com/user-attachments/assets/7209cddf-5ee0-4b02-9b53-54cbb45e473d)
