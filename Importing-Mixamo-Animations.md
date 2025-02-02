@@ -21,6 +21,5 @@ Select the folder, you can see that the library name and input folder change. Yo
 When you hit run it will throw errors, this is expected. You can find the animation library resource in the res://data/generated/animation. If there is already a file there with that name it will be incremented.      
 ![Screenshot from 2025-02-01 21-22-15](https://github.com/user-attachments/assets/be794dc5-cdee-4f82-8b72-c9f566c9aef8)  
 ![Screenshot from 2025-02-01 21-22-48](https://github.com/user-attachments/assets/aac0a822-1095-4bac-b5d5-179e1d8d89e8)
-
-
-
+  
+You can now use the AnimationLibrary Resource and manually add it to an AnimationTree, or [Export it in a ZIP File](Exporting-Resource-Packs) to be loaded at run-time 
