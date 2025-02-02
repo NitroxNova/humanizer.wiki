@@ -11,6 +11,7 @@ You'll need to create a data > input folder in the root of your project, with su
 
 
 From the Project>Tools>Humanizer Import menu, you can find all of the asset import functions.  
+![Screenshot from 2025-02-01 19-08-40](https://github.com/user-attachments/assets/e2e51f16-19a5-48f4-b9e6-2c7293a600df)
   
 
 
