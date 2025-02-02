@@ -7,7 +7,7 @@
 ## Important!
 [Use the latest 2.1.2 release](https://github.com/NitroxNova/humanizer/releases/tag/v2.1.2)  
 new version with separate import and authoring plugins, coming soon!   
-humanizer [import plugin](Import Plugin)  
+humanizer [Import Plugin](Import-Plugin)  
 humanizer [author plugin](https://github.com/NitroxNova/humanizer_author)  
   
 ## How to Use  
