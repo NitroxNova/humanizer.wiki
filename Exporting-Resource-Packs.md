@@ -8,4 +8,9 @@ You'll want to specify a new pack name, and select all the assets you want to in
 ![Screenshot from 2025-02-01 21-57-06](https://github.com/user-attachments/assets/6a85017c-c074-498e-863b-f9fd9b0925d4)
 
 When you hit 'Generate' it will save the pack config and create a new zip file in the res://export folder (godot does not recognize zips so you'll have to open the file browser to see it)  
-![Screenshot from 2025-02-01 22-00-10](https://github.com/user-attachments/assets/bede2ac6-0f67-4bad-b55a-c08777d5a108)
+![Screenshot from 2025-02-01 22-00-10](https://github.com/user-attachments/assets/76aaea0c-759a-4033-a09f-20264c435e1b)  
+
+You can then move the zips into any folder defined in the Project Settings > Asset Import Paths, it has "res://humanizer" and "user://humanizer" by default, but you can add more paths if needed.  
+![Screenshot from 2025-02-01 22-20-22](https://github.com/user-attachments/assets/7fa823dd-4a53-4c59-8b80-a35f653fc0a5)
+
+
