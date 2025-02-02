@@ -2,7 +2,7 @@ This getting started will assume that you have learned basics about setting up a
 # Installing Package
 ## Step 1: Get Package
 Download the latest version of Humanizer from the Releases section. This can be found below:
-[Releases](https://github.com/NitroxNova/humanizer/releases)
+[Releases](https://github.com/NitroxNova/humanizer/releases) . For version 3, you will also need the [Humanizer Assets](https://github.com/NitroxNova/humanizer_assets) also placed in the addons folder, but it does not need to be enabled.  
 ## Step 2: Unzip Package
 Extract the humanizer package into the "addons" folder in the project.
 ## Step 3: Rename Folder
