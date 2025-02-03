@@ -1,4 +1,4 @@
-You will need the [Humanizer Import](Humanizer-Import) plugin installed.  
+You will need the [Humanizer Import](Import-Plugin) plugin installed.  
 
 Once you've imported your equipment, materials, animations or targets, you will want to pack them. Open the dialogue from Project > Tools > Humanizer Import > Generate ZIP  
 ![Screenshot from 2025-02-01 21-52-15](https://github.com/user-attachments/assets/77e62cde-80b9-4c6a-8c13-a425af91ea55)  
