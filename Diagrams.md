@@ -6,5 +6,6 @@ flowchart TD
     mpfb2 --> target[MakeTarget - target files] --> hz_import 
     materials[Custom Material3Ds and HumanizerOverlays, made in Godot] --> hz_import
     mixamo[FBX animations from Mixamo.com] --> hz_import
-    hz_import --> zip_export[Package resource and data files into ZIPs]
+    hz_import --> zip_export[Package resource and data files into ZIPs] --> humanizer[Main Humanizer Plugin v3 - requires humanizer_assets]
+    
 ```
