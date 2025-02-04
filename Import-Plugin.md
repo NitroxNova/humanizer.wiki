@@ -1,3 +1,5 @@
+Humanizer v3 and Import Plugin Require Godot 4.4 beta  
+
 You should have your import environment separate from you game dev environment. Assets are packaged in zip files, so you can just drop them into your main project once generated. But if you need to change or update anything, its good to keep the original files. you will need to have the [humanizer](https://github.com/NitroxNova/humanizer) Version 3 (current) main plugin and the [humanizer_import](https://github.com/NitroxNova/humanizer_import) plugin in the addons folder. Rename them to remove any version numbers, the folders need to be named exactly 'humanizer' and 'humanizer_import'. You Do Not Need the humanizer_assets, as they wont be loaded anyway.  
   
 ![Screenshot from 2025-02-01 19-33-02](https://github.com/user-attachments/assets/65509474-27bb-49a0-93c3-f68e45063574)
