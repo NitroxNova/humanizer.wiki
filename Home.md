@@ -17,6 +17,7 @@ humanizer [author plugin](https://github.com/NitroxNova/humanizer_author)
 - [Rigging Equipment](Rigging-Equipment)
 - [Attaching Equipment to Human](Working-with-Equipment)
 - [Using Shapekeys](Working-With-Shapekeys)
+- [Importing Mixamo Animations](Importing-Mixamo-Animations)  
 
 ## FEATURES:
 
@@ -41,7 +42,6 @@ humanizer [author plugin](https://github.com/NitroxNova/humanizer_author)
 
 ### Setup and Usage (FAQ):
 
-- [Mixamo Animation Import](https://youtu.be/_TsO6bwbGsM)
 - [New MPFB2 Clothing Import](https://youtu.be/CKi8rJdgSFY)
 - [Rigged Assets Tutorial](https://www.youtube.com/watch?v=NMK_w39wKi0)
 - [Materials and Overlays Tutorial](https://www.youtube.com/watch?v=LnubU2OzvQA)
