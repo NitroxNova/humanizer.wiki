@@ -20,7 +20,8 @@ humanizer [author plugin](https://github.com/NitroxNova/humanizer_author)
 - [Rigging Equipment](Rigging-Equipment)
 - [Attaching Equipment to Human](Working-with-Equipment)
 - [Using Shapekeys](Working-With-Shapekeys)
-- [Importing Mixamo Animations](Importing-Mixamo-Animations)  
+- [Importing Mixamo Animations](Importing-Mixamo-Animations) 
+- [In-game Example Menu](https://github.com/NitroxNova/Humanizer_Example) 
 
 ## FEATURES:
 
@@ -36,16 +37,6 @@ humanizer [author plugin](https://github.com/NitroxNova/humanizer_author)
 # Optional (but highly recommended):
 
 - [Jolt Engine for Godot](https://godotengine.org/asset-library/asset/1918)
-
-# Setup and Usage (FAQ):
-
-- [New MPFB2 Clothing Import](https://youtu.be/CKi8rJdgSFY)
-- [Rigged Assets Tutorial](https://www.youtube.com/watch?v=NMK_w39wKi0)
-- [Materials and Overlays Tutorial](https://www.youtube.com/watch?v=LnubU2OzvQA)
-- [Adding Custom Shapekey Targets](https://www.youtube.com/watch?v=scM3nRpdX20)
-- [Stress Testing & Implications](https://youtu.be/g8RZiBSZXB8)
-- [Global Config Settings](https://www.youtube.com/watch?v=nAn8TILgigM)
-- [In-game Example Menu](https://github.com/NitroxNova/Humanizer_Example)
 
 # UPCOMING:
 
