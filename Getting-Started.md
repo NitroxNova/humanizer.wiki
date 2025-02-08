@@ -1,8 +1,8 @@
 This getting started will assume that you have learned basics about setting up a project in Godot and have familiarity with Godot folder structures and how to interact with Godot.
 # Installing Package
 ## Step 1: Get Package
-Download the latest version of Humanizer from the Releases section. This can be found below:
-[Releases](https://github.com/NitroxNova/humanizer/releases) . For version 3, you will also need the [Humanizer Assets](https://github.com/NitroxNova/humanizer_assets) also placed in the addons folder, but it does not need to be enabled.  
+Download the latest release for Humanizer version 2 (Godot 4.3) from the Releases section. This can be found under
+[Releases](https://github.com/NitroxNova/humanizer/releases) . For version 3 (Godot 4.4, under development), you will also need the [Humanizer Assets](https://github.com/NitroxNova/humanizer_assets) also placed in the addons folder, and renamed to "humanizer_assets".  
 ## Step 2: Unzip Package
 Extract the humanizer package into the "addons" folder in the project.
 ## Step 3: Rename Folder
@@ -18,7 +18,9 @@ Open the addons/humanizer/scenes/tests/character3d.tscn and run it, or the stres
 ![Screenshot from 2025-02-07 23-11-43](https://github.com/user-attachments/assets/0b9107ea-0f42-48cc-82ed-6bcc8b0dae60)
 ![Screenshot from 2025-02-07 23-11-26](https://github.com/user-attachments/assets/360034ce-746c-452e-8bd4-1018230dab6b)
 
-# Changing the Config:
+# Changing the Config
+- version 2 [Global Config](Global-Config)
+- version 3 [Project Settings](Project-Settings)
 
 
 # Ready for Adding Cloths and attachments.
