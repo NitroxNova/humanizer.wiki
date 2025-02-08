@@ -1,3 +1,4 @@
+# Project Settings - Version 3 Only  
 Currently Under Development - See Discussion - https://github.com/NitroxNova/humanizer/discussions/44  
 
 You can find the humanizer settings under Project Settings > Addons > Humanizer  
