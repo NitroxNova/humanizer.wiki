@@ -1,5 +1,5 @@
 
-# Global Config Settings  
+# Global Config Settings - Version 2 Only
 
 You can find the Global Config under the 'Project Settings' -> 'Globals' tab. double click on the path to open the scene
 
