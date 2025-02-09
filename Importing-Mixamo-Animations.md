@@ -1,6 +1,6 @@
-In version 2, you can find the animation import node in the [Authoring Scene](Authoring-Scene). A dialouge will popup on the right with options. Hit the run checkbox to generate the resource. You can find the mixamo character in data/animations/mixamo_character/mixamo_reduced.fbx  
+In version 2, you can find the animation import node in the [Authoring Scene](Authoring-Scene). Click on the node, and a dialouge with some options should show up in the inspector on the right. Hit the run checkbox to generate the resource. You can find the mixamo character in data/animations/mixamo_character/mixamo_reduced.fbx  
  
-In version 3 you will need the [Import Plugin](Import-Plugin) installed, and the mixmo_reduced will be at addons/humanizer_import/animation/mixamo_reduced.fbx. This is the reduced mesh that you will upload to www.Mixamo.com  
+In version 3 you will need the [Import Plugin](Import-Plugin) installed, and the mixmo_reduced will be at addons/humanizer_import/animation/mixamo_reduced.fbx. This is the reduced mesh that you will upload to www.Mixamo.com    
 ![Screenshot from 2025-02-01 20-10-50](https://github.com/user-attachments/assets/4cb08675-2311-4ed2-b883-28cd4c957cdb)
   
 Hit 'Next' and select whatever animation you want  
