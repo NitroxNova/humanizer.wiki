@@ -12,9 +12,9 @@ Under "Project > Project Settings.." and enable both the Humanizer plugin and th
 ![Screenshot from 2024-10-21 23-01-40](https://github.com/user-attachments/assets/67239d32-2b27-45bf-aa3d-65602e944055)
 
 ## Step 4: Test  
-Open the addons/humanizer/scenes/tests/character3d.tscn and run it, or the stress_tester in the same folder. It should look something like this:  
+Open the addons/humanizer/scenes/tests/character3d.tscn and run it, or the stress_tester in the same folder. You can use the arrow keys to make them run. It should look something like this:  
 ![Screenshot from 2025-02-07 23-11-43](https://github.com/user-attachments/assets/0b9107ea-0f42-48cc-82ed-6bcc8b0dae60)
-![Screenshot from 2025-02-07 23-11-26](https://github.com/user-attachments/assets/360034ce-746c-452e-8bd4-1018230dab6b)
+![Screenshot from 2025-02-08 21-35-46](https://github.com/user-attachments/assets/d306867a-452a-49df-8982-9aab4d739e7e)
   
 You can also open up the [Authoring Scene](Authoring-Scene) in the editor, if youre using version 2 
 
