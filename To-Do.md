@@ -1,5 +1,13 @@
 move macros and default body into main plugin so it "works" standalone for asset library
 
+look at material import changes - https://github.com/NitroxNova/humanizer/issues/48  
+
+look into vrm export - https://github.com/NitroxNova/humanizer/issues/36
+
+look into godot humanoid and motion tracking - https://github.com/NitroxNova/humanizer/issues/30 https://github.com/GuilhermeGSousa/godot-motion-matching  
+
+look into xr animation - https://github.com/NitroxNova/humanizer/issues/23  
+
 fix the female casual outfit to use original scales, was exported incorrectly
 
 make skeletons modular - will require generating weights in main program instead of importer (do we still want to cache these? will test)
