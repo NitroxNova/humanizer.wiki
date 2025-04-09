@@ -17,7 +17,7 @@ make skeletons modular - will require generating weights in main program instead
 might remove the resource caching, since godot has its own built in, and from the registry as well (so its just paths not the whole resource) - ideally we would have as little loaded in ram as possible since a multiplayer game will have many other processes running that will need those resources
 
 
---- DONE ---  
+----------------------------- DONE --------------------------------  
   
 fix race normalizing - https://github.com/NitroxNova/humanizer/commit/a2c2b4a5e3a1f06f660d7dce911a0217ef4ddcec
 
