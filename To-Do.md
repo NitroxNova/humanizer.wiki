@@ -1,7 +1,5 @@
 layered skin textures - skin, wrinkles, freckles, lips mask ect, current skin textures dont work well with different skin tones 
 
-move macros and default body into main plugin so it "works" standalone for asset library
-
 proper plugin  folder structure for assets and import plugin  
 
 look at material import changes - https://github.com/NitroxNova/humanizer/issues/48  
@@ -24,3 +22,5 @@ might remove the resource caching, since godot has its own built in, and from th
 fix race normalizing - https://github.com/NitroxNova/humanizer/commit/a2c2b4a5e3a1f06f660d7dce911a0217ef4ddcec
 
 update authoring scene to version 3 - https://github.com/NitroxNova/humanizer_author/commit/1820aeaba3423a8d4944b60cb770de3cc47757b5 
+
+move macros and default body into main plugin so it works standalone for asset library - https://github.com/NitroxNova/humanizer/commit/c0ad32957e9fa4af0157eddaff45f9cdc2e88bd3
