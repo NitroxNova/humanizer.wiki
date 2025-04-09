@@ -2,6 +2,8 @@ layered skin textures - skin, wrinkles, freckles, lips mask ect, current skin te
 
 move macros and default body into main plugin so it "works" standalone for asset library
 
+proper plugin  folder structure for assets and import plugin  
+
 look at material import changes - https://github.com/NitroxNova/humanizer/issues/48  
 
 look into vrm export - https://github.com/NitroxNova/humanizer/issues/36
@@ -21,4 +23,4 @@ might remove the resource caching, since godot has its own built in, and from th
   
 fix race normalizing - https://github.com/NitroxNova/humanizer/commit/a2c2b4a5e3a1f06f660d7dce911a0217ef4ddcec
 
- 
+update authoring scene to version 3 - https://github.com/NitroxNova/humanizer_author/commit/1820aeaba3423a8d4944b60cb770de3cc47757b5 
