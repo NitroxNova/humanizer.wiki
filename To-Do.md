@@ -19,6 +19,6 @@ might remove the resource caching, since godot has its own built in, and from th
 
 --- DONE ---  
   
-070425 - fix race normalizing - https://github.com/NitroxNova/humanizer/commit/a2c2b4a5e3a1f06f660d7dce911a0217ef4ddcec
+fix race normalizing - https://github.com/NitroxNova/humanizer/commit/a2c2b4a5e3a1f06f660d7dce911a0217ef4ddcec
 
  
