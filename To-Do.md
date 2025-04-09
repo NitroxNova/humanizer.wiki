@@ -16,6 +16,7 @@ might remove the resource caching, since godot has its own built in, and from th
 
 
 --- DONE ---  
+  
 070425 - fix race normalizing
 
  
