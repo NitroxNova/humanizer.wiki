@@ -1,3 +1,5 @@
+layered skin textures - skin, wrinkles, freckles, lips mask ect, current skin textures dont work well with different skin tones 
+
 move macros and default body into main plugin so it "works" standalone for asset library
 
 look at material import changes - https://github.com/NitroxNova/humanizer/issues/48  
