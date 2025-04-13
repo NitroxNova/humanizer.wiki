@@ -31,6 +31,8 @@
 
 # DONE
 
+parse shear scale in mhclo - https://github.com/NitroxNova/humanizer/commit/f486bbc51bcdda69ef68933487724ab04da24380
+
 move macros and default body into main plugin so it works standalone for asset library - https://github.com/NitroxNova/humanizer/commit/c0ad32957e9fa4af0157eddaff45f9cdc2e88bd3
   
 fix race normalizing - https://github.com/NitroxNova/humanizer/commit/a2c2b4a5e3a1f06f660d7dce911a0217ef4ddcec
