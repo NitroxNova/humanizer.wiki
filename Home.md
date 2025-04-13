@@ -38,12 +38,4 @@ humanizer [author plugin](https://github.com/NitroxNova/humanizer_author)
 
 - [Jolt Engine for Godot](https://godotengine.org/asset-library/asset/1918)
 
-# UPCOMING:
-
-- [English to Face Shapes](https://github.com/met4citizen/TalkingHead/blob/cf86ab31942bd0ee38d0e952214fcb1542dc0e67/modules/lipsync-en.mjs#L14-27)
-- Bake in pose (statues)
-- Dismemberment
-- More material and overlay options
-- Procedurally generated skin textures
-- Compute shaders and visual shaders for faster everything (maybe)
-- Bone poses for clothing (like high heels)
+# UPCOMING: [To-Do List](To-Do)
