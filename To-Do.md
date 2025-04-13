@@ -1,3 +1,4 @@
+# TO DO
 -handle shear scale - examples female_toigo_suit and elvs_island_princess_hair
 
 -layered skin textures - skin, wrinkles, freckles, lips mask ect, current skin textures dont work well with different skin tones 
@@ -28,7 +29,7 @@
 
 -Bone poses for clothing (like high heels)
 
------------------------------ DONE --------------------------------  
+# DONE
 
 move macros and default body into main plugin so it works standalone for asset library - https://github.com/NitroxNova/humanizer/commit/c0ad32957e9fa4af0157eddaff45f9cdc2e88bd3
   
