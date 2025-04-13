@@ -1,21 +1,32 @@
-layered skin textures - skin, wrinkles, freckles, lips mask ect, current skin textures dont work well with different skin tones 
+-handle shear scale - examples female_toigo_suit and elvs_island_princess_hair
 
-proper plugin  folder structure for assets and import plugin  
+-layered skin textures - skin, wrinkles, freckles, lips mask ect, current skin textures dont work well with different skin tones 
 
-look at material import changes - https://github.com/NitroxNova/humanizer/issues/48  
+-proper plugin  folder structure for assets and import plugin  
 
-look into vrm export - https://github.com/NitroxNova/humanizer/issues/36
+-look at material import changes - https://github.com/NitroxNova/humanizer/issues/48  
 
-look into godot humanoid and motion tracking - https://github.com/NitroxNova/humanizer/issues/30 https://github.com/GuilhermeGSousa/godot-motion-matching  
+-look into vrm export - https://github.com/NitroxNova/humanizer/issues/36
 
-look into xr animation - https://github.com/NitroxNova/humanizer/issues/23  
+-look into godot humanoid and motion tracking - https://github.com/NitroxNova/humanizer/issues/30 https://github.com/GuilhermeGSousa/godot-motion-matching  
 
-fix the female casual outfit to use original scales, was exported incorrectly
+-look into xr animation - https://github.com/NitroxNova/humanizer/issues/23  
 
-make skeletons modular - will require generating weights in main program instead of importer (do we still want to cache these? will test)
+-fix the female casual outfit to use original scales, was exported incorrectly
 
-might remove the resource caching, since godot has its own built in, and from the registry as well (so its just paths not the whole resource) - ideally we would have as little loaded in ram as possible since a multiplayer game will have many other processes running that will need those resources
+-make skeletons modular - will require generating weights in main program instead of importer (do we still want to cache these? will test)
 
+-might remove the resource caching, since godot has its own built in, and from the registry as well (so its just paths not the whole resource) - ideally we would have as little loaded in ram as possible since a multiplayer game will have many other processes running that will need those resources
+
+-[English to Face Shapes](https://github.com/met4citizen/TalkingHead/blob/cf86ab31942bd0ee38d0e952214fcb1542dc0e67/modules/lipsync-en.mjs#L14-27)
+
+-Bake in pose button in authoring scene (statues)
+
+-import Poses from makehuman 
+
+-Dismemberment
+
+-Bone poses for clothing (like high heels)
 
 ----------------------------- DONE --------------------------------  
 
