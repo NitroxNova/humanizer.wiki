@@ -1,5 +1,4 @@
 # TO DO
--handle shear scale - examples female_toigo_suit and elvs_island_princess_hair
 
 -layered skin textures - skin, wrinkles, freckles, lips mask ect, current skin textures dont work well with different skin tones 
 
@@ -31,10 +30,12 @@
 
 # DONE
 
-parse shear scale in mhclo - https://github.com/NitroxNova/humanizer/commit/f486bbc51bcdda69ef68933487724ab04da24380
+-handle shear scale - examples female_toigo_suit and elvs_island_princess_hair - decided to just get the bounding box for performance reasons - https://github.com/NitroxNova/humanizer/commit/6723f9472f2158318439ce4d35be7595a5284513
 
-move macros and default body into main plugin so it works standalone for asset library - https://github.com/NitroxNova/humanizer/commit/c0ad32957e9fa4af0157eddaff45f9cdc2e88bd3
+-parse shear scale in mhclo - https://github.com/NitroxNova/humanizer/commit/f486bbc51bcdda69ef68933487724ab04da24380
+
+-move macros and default body into main plugin so it works standalone for asset library - https://github.com/NitroxNova/humanizer/commit/c0ad32957e9fa4af0157eddaff45f9cdc2e88bd3
   
-fix race normalizing - https://github.com/NitroxNova/humanizer/commit/a2c2b4a5e3a1f06f660d7dce911a0217ef4ddcec
+-fix race normalizing - https://github.com/NitroxNova/humanizer/commit/a2c2b4a5e3a1f06f660d7dce911a0217ef4ddcec
 
-update authoring scene to version 3 - https://github.com/NitroxNova/humanizer_author/commit/1820aeaba3423a8d4944b60cb770de3cc47757b5 
+-update authoring scene to version 3 - https://github.com/NitroxNova/humanizer_author/commit/1820aeaba3423a8d4944b60cb770de3cc47757b5 
