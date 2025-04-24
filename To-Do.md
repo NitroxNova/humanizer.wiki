@@ -30,6 +30,8 @@
 
 # DONE
 
+- optimize macro combos (old configs wont work) - https://github.com/NitroxNova/humanizer/commit/20c8896d6d1cb9c7195015b42e5417e75e1c7ee0
+
 - generate assets directly to res://humanizer - https://github.com/NitroxNova/humanizer_import/commit/814bca4c5d3904d98caa476c0f2238583e8cb62c
 
 - handle shear scale - examples female_toigo_suit and elvs_island_princess_hair - decided to just get the bounding box for performance reasons - https://github.com/NitroxNova/humanizer/commit/6723f9472f2158318439ce4d35be7595a5284513
