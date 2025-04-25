@@ -26,6 +26,8 @@
 
 -Bone poses for clothing (like high heels)
 
+- soft bodies - https://docs.godotengine.org/en/stable/tutorials/physics/soft_body.html https://www.youtube.com/watch?v=7higlB3ueDk  https://youtu.be/mdyRO8_q7lI 
+
 # DONE
 
 - optimize macro combos (old configs wont work) - https://github.com/NitroxNova/humanizer/commit/20c8896d6d1cb9c7195015b42e5417e75e1c7ee0
