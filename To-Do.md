@@ -4,8 +4,6 @@
 
 -proper plugin  folder structure for assets and import plugin  
 
--look at material import changes - https://github.com/NitroxNova/humanizer/issues/48  
-
 -look into vrm export - https://github.com/NitroxNova/humanizer/issues/36
 
 -look into godot humanoid and motion tracking - https://github.com/NitroxNova/humanizer/issues/30 https://github.com/GuilhermeGSousa/godot-motion-matching  
