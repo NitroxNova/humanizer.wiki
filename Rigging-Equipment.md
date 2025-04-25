@@ -25,7 +25,7 @@ Now you'll want to export the project in the .glb format. Make sure you name it 
   
 ## Add root bone name to MHCLO file
 
-Now using asset importer to define bones WIP
+Now using asset importer to define bones - select bone name from the drop down when doing manual import
 
-You will need to look at the skeleton to determine which bone on the base skeleton to attach the equipment to. Each equipment will only be attached to one bone (so if you have wings they will need to be left and right body parts). By default, most the retargeted skeletons will have the same bone names.
+You will need to look at the skeleton to determine which bone on the base skeleton to attach the equipment to. Each equipment will only be attached to one bone (so if you have detatched wings they will need to be left and right body parts). By default, most the retargeted skeletons will have the same bone names.
   
